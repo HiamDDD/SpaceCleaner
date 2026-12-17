@@ -10,4 +10,5 @@ public class GameSettings {
 
     public static final int SHIP_WIDTH = 150;
     public static final int SHIP_HEIGHT = 150;
+    public static final float TRASH_VELOCITY =5;
 }

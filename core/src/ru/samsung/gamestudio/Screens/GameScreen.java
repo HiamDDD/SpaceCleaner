@@ -1,15 +1,15 @@
-package ru.samsung.gamestudio;
-
-import static ru.samsung.gamestudio.GameSettings.SCREEN_HEIGHT;
-import static ru.samsung.gamestudio.GameSettings.SCREEN_WIDTH;
+package ru.samsung.gamestudio.Screens;
 
 import com.badlogic.gdx.Gdx;
-import com.badlogic.gdx.Screen;
 import com.badlogic.gdx.ScreenAdapter;
 import com.badlogic.gdx.graphics.Color;
 import com.badlogic.gdx.math.Vector3;
-import com.badlogic.gdx.physics.box2d.World;
 import com.badlogic.gdx.utils.ScreenUtils;
+
+import ru.samsung.gamestudio.GameResources;
+import ru.samsung.gamestudio.GameSettings;
+import ru.samsung.gamestudio.MyGdxGame;
+import ru.samsung.gamestudio.objects.ShipObject;
 
 public class GameScreen extends ScreenAdapter {
     MyGdxGame myGdxGame;
