@@ -8,6 +8,7 @@ import com.badlogic.gdx.physics.box2d.World;
 public class ShipObject extends GameObject {
     public ShipObject(int x, int y, int width, int height, String texturePath, World world) {
         super(texturePath, x, y, width, height, world);
+        body.setLinearDamping(10);
     }
     private void putInFrame() {
         if (getY() > (GameSettings.SCREEN_HEIGHT / 2f - height / 2f)) {
@@ -15,12 +16,12 @@ public class ShipObject extends GameObject {
         }
         if (getY() <= (height / 2f)) {
             setY(height / 2);
-            if (getX() < (-width / 2f)) {
-                setX(GameSettings.SCREEN_WIDTH);
-            }
-            if (getX() > (GameSettings.SCREEN_WIDTH + width / 2f)) {
-                setX(0);
-            }
+        }
+        if (getX() < (-width / 2f)) {
+            setX(GameSettings.SCREEN_WIDTH);
+        }
+        if (getX() > (GameSettings.SCREEN_WIDTH + width / 2f)) {
+            setX(0);
         }
     }
     @Override
