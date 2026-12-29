@@ -2,4 +2,6 @@ package ru.samsung.gamestudio;
 
 public class GameResources {
     public static final String SHIP_IMG_PATH = "ship.png";
+    public static final String TRASH_IMG_PATH ="trash.png";
+    public static final String  BULLET_IMG_PATH = "bullet.png";
 }
