@@ -64,7 +64,12 @@ public class GameScreen extends ScreenAdapter {
         }
 
         draw();
+
+        if (!shipObject.isAlive()) {
+            System.out.println("Game over!");
+        }
     }
+
 
     private void handleInput() {
         if (Gdx.input.isTouched()) {
@@ -73,9 +78,10 @@ public class GameScreen extends ScreenAdapter {
         }
     }
 
+
     private void updateTrash() {
         for (int i = 0; i < trashArray.size(); i++) {
-            if (!trashArray.get(i).isInFrame()) {
+            if (!trashArray.get(i).isInFrame() || !trashArray.get(i).isAlive()) {
                 myGdxGame.world.destroyBody(trashArray.get(i).body);
                 trashArray.remove(i--);
             }
